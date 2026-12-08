@@ -1,6 +1,19 @@
 # Fuentes de investigación (Perplexity)
+fuentes 1: https://exportaciones.cancilleria.gob.ar/Estadistica/imagen_producto/5731  
+https://www.argentina.gob.ar/normativa/recurso/24788/dn4238-1968cap27/htm
+https://informacionpublica.paraguay.gov.py/public/3482887-RespuestaAIPpdf-RespuestaAIP.pdf
+https://cancilleria.gob.ar/es/actualidad/noticias/la-argentina-abrio-el-mercado-de-paraguay-para-carne-y-menudencias-porcinas
+fuentes 2: https://www.argentina.gob.ar/normativa/nacional/norma-30023/texto
+https://www.boletinoficial.gov.ar/detalleAviso/primera/239288/20201229
+https://www.argentina.gob.ar/sites/default/files/2021/10/anexo.pdf
+https://www.argentina.gob.ar/sites/default/files/2021/10/anexo.pdf
+fuentes 3: https://www.argentina.gob.ar/centros-de-frontera/posadas
+https://www.argentina.gob.ar/centros-de-frontera/posadas
+https://realfrete.com/es/guias/rutas/encarnacion-posadas
+https://www.elterritorio.com.ar/noticias/2026/05/21/886950-las-largas-filas-para-cruzar-de-encarnacion-a-posadas-se-repiten-desde-hace-semanas
 
-**Enlace compartido del hilo de Perplexity:**
+
+https://www.perplexity.ai/session/e21356ee-b965-4636-8b6c-49936ad2dc2a
 
 ---
 
