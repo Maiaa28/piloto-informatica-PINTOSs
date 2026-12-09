@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- https://gamma.app/docs/Exportar-chipa-congelada-a-Paraguay-mp1eb7p0d55ewm6
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
